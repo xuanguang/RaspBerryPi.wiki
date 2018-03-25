@@ -6,7 +6,8 @@ sudo apt-get update
 sudo apt-get install sense-hat
 sudo reboot
 ```
-But if we install 'sense-hat' in another Ubuntu system (such as Desktop, 'Bash on Ubuntu on Windows', etc.), it is much different. <br />
+But if we install 'sense-hat' in another Ubuntu system (such as Desktop, 'Bash on Ubuntu on Windows', etc.), it is much different.
+
 **1. Normal Ubuntu** <br />
 We can download 'sense-hat' package first, from this [link](https://pypi.python.org/packages/15/be/b4fb144778db838aaf6bf86d939407627b2e6283503fa91195dbcafeb6c6/sense-hat-2.2.0.tar.gz#md5=69929250cb72349a8a82edf2584b1d83) on this [page](https://pypi.python.org/pypi/sense-hat#downloads).
 ```
